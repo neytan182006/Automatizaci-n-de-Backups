@@ -1,0 +1,5 @@
+# Ejemplo de tarea programada (crontab -e) para correr el backup todos los
+# dias a las 2:00 AM, respaldando /var/www hacia /backups
+#
+# minuto hora dia-mes mes dia-semana comando
+0 2 * * * /ruta/al/proyecto/scripts/backup.sh /var/www /backups >> /var/log/backup_cron.log 2>&1
